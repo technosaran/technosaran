@@ -1,81 +1,167 @@
-<div align="center">
-
-# Hi, I'm Saran R 👋
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=620&lines=AI+%26+ML+Student;Java+Developer;Building+arthaX;Turning+ideas+into+intelligent+products" alt="Typing SVG" />
-
-**AI & ML @ Panimalar · Class of 2027 · Chennai, India**
-
-I build clean, useful software at the intersection of **artificial intelligence**, **Java**, and modern web development.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-technosaran.me-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://technosaran.me)
-[![GitHub](https://img.shields.io/badge/GitHub-technosaran-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/technosaran)
-[![Profile Views](https://komarev.com/ghpvc/?username=technosaran&label=Profile%20Views&color=7C3AED&style=for-the-badge)](https://github.com/technosaran)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 Studying **Artificial Intelligence & Machine Learning** at **Panimalar**, graduating in **2027**
-- ☕ Focused on **Java** and strong problem-solving fundamentals
-- 🚀 Currently building **[arthaX](https://github.com/technosaran/arthaX)**
-- 🧠 Interested in applied AI, intelligent products, and clean software design
-- 🌐 Explore my work and story at **[technosaran.me](https://technosaran.me)**
-- 💡 I believe great products are simple on the surface and thoughtful underneath
-
-## 🛠️ Tech Stack
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,45:312e81,100:7c3aed&height=230&section=header&text=SARAN%20R&fontSize=68&fontColor=ffffff&fontAlign=50&fontAlignY=44&desc=THE%20ARTHAX%20UNIVERSE&descSize=17&descAlign=50&descAlignY=66" alt="Saran R — The arthaX Universe" />
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<sub>PHYSICS&nbsp;&nbsp;×&nbsp;&nbsp;MONEY&nbsp;&nbsp;×&nbsp;&nbsp;ARTIFICIAL INTELLIGENCE</sub>
+
+# E = mc²
+
+### Energy = Mind × Code²
+
+Einstein said a little mass contains enormous energy.<br/>
+I believe a little code — squared by curiosity — can do the same.
+
+**I am Saran R.** I don't collect technologies.<br/>
+I build a universe where they gravitate around one idea: **[arthaX](https://github.com/technosaran/arthaX)**.
 
 </div>
 
-## 🚀 Featured Projects
+<br/>
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h2>⚛</h2>
+      <strong>PHYSICS</strong><br/>
+      <sub>FIRST PRINCIPLES</sub>
+      <br/><br/>
+      Strip every problem down<br/>to its smallest true law.
+    </td>
+    <td width="33%" align="center">
+      <h2>₹</h2>
+      <strong>MONEY</strong><br/>
+      <sub>ARTHA · VALUE IN MOTION</sub>
+      <br/><br/>
+      Wealth is energy with direction.<br/>Software should give it both.
+    </td>
+    <td width="33%" align="center">
+      <h2>◉</h2>
+      <strong>AI</strong><br/>
+      <sub>THE MULTIPLIER</sub>
+      <br/><br/>
+      Intelligence is not the product.<br/>It is the exponent.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 01 — The star at the centre
+
+<table>
+  <tr>
+    <td width="62%">
+      <h3><a href="https://github.com/technosaran/arthaX">arthaX</a></h3>
+      My flagship. A universe under construction — where the logic of physics,<br/>
+      the gravity of money, and the intelligence of AI are being fused into one product.
+      <br/><br/>
+      <em>Not a side project. The centre of mass.</em>
+    </td>
+    <td width="38%" align="center">
+      <sub>STATUS</sub><br/><strong>FORMING</strong>
+      <br/><br/>
+      <sub>GRAVITY</sub><br/><strong>INCREASING</strong>
+      <br/><br/>
+      <sub>ESCAPE VELOCITY</sub><br/><strong>NOT YET</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="62%">
+      <h3><a href="https://technosaran.me">technosaran.me</a></h3>
+      The observatory. A signal station transmitting who I am,<br/>
+      what I have built, and where this universe is heading.
+    </td>
+    <td width="38%" align="center">
+      <sub>SIGNAL</sub><br/><strong>LIVE</strong>
+      <br/><br/>
+      <sub>SOURCE</sub><br/><a href="https://github.com/technosaran/saran-portfolio"><strong>saran-portfolio</strong></a>
+    </td>
+  </tr>
+</table>
+
+```text
+                    Java · the core
+                          │
+                          │
+        AI / ML ─────── arthaX ─────── TypeScript
+                          │
+                          │
+                    Money · the gravity
+```
+
+## 02 — The elements I react with
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h2>Jv</h2><sub>JAVA<br/>THE CORE</sub></td>
+    <td align="center" width="25%"><h2>Py</h2><sub>PYTHON<br/>THE CATALYST</sub></td>
+    <td align="center" width="25%"><h2>Ts</h2><sub>TYPESCRIPT<br/>THE SURFACE</sub></td>
+    <td align="center" width="25%"><h2>Ml</h2><sub>MACHINE LEARNING<br/>THE EXPONENT</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><h2>Js</h2><sub>JAVASCRIPT<br/>THE CURRENT</sub></td>
+    <td align="center" width="25%"><h2>Ht</h2><sub>HTML<br/>THE STRUCTURE</sub></td>
+    <td align="center" width="25%"><h2>Cs</h2><sub>CSS<br/>THE LIGHT</sub></td>
+    <td align="center" width="25%"><h2>Gt</h2><sub>GIT<br/>THE MEMORY</sub></td>
+  </tr>
+</table>
+
+## 03 — Laws of this universe
+
+<table>
+  <tr>
+    <td width="12%" align="center"><strong>I</strong></td>
+    <td><strong>Simplicity is conserved.</strong> Complexity may move, but it must never multiply without a reason.</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>II</strong></td>
+    <td><strong>Curiosity compounds.</strong> One honest question, squared daily, becomes expertise.</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>III</strong></td>
+    <td><strong>Build the centre first.</strong> A product without a centre of mass is just scattered features.</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>IV</strong></td>
+    <td><strong>Ship, then refine the orbit.</strong> A launched imperfect thing teaches more than a perfect thing imagined.</td>
+  </tr>
+</table>
+
+## 04 — Coordinates
+
+<table>
+  <tr>
+    <td width="28%"><sub>ORIGIN</sub></td>
+    <td><strong>Panimalar</strong> — Artificial Intelligence & Machine Learning</td>
+  </tr>
+  <tr>
+    <td><sub>HORIZON</sub></td>
+    <td><strong>2027</strong> — the year this orbit widens</td>
+  </tr>
+  <tr>
+    <td><sub>BASE</sub></td>
+    <td><strong>Chennai, India</strong></td>
+  </tr>
+  <tr>
+    <td><sub>CENTRE OF MASS</sub></td>
+    <td><a href="https://github.com/technosaran/arthaX"><strong>arthaX</strong></a></td>
+  </tr>
+  <tr>
+    <td><sub>SIGNAL</sub></td>
+    <td><a href="https://technosaran.me"><strong>technosaran.me</strong></a></td>
+  </tr>
+</table>
+
+<br/>
 
 <div align="center">
 
-<a href="https://github.com/technosaran/arthaX">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=technosaran&repo=arthaX&theme=tokyonight&hide_border=true" alt="arthaX" />
-</a>
-<a href="https://github.com/technosaran/saran-portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=technosaran&repo=saran-portfolio&theme=tokyonight&hide_border=true" alt="saran-portfolio" />
-</a>
+<sub>e&nbsp;&nbsp;·&nbsp;&nbsp;m&nbsp;&nbsp;·&nbsp;&nbsp;c²</sub>
+
+### Small mass. Squared code. Enormous energy.
+
+**[Enter the observatory → technosaran.me](https://technosaran.me)**
 
 </div>
 
-| Project | What it is |
-| :--- | :--- |
-| **[arthaX](https://github.com/technosaran/arthaX)** | My flagship project — currently in active development. |
-| **[Portfolio](https://technosaran.me)** | An interactive developer portfolio showcasing my skills, projects, and journey. ([Source](https://github.com/technosaran/saran-portfolio)) |
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=technosaran&show_icons=true&theme=tokyonight&hide_border=true" alt="Saran R's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=technosaran&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=technosaran&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
----
-
-<div align="center">
-
-### *"Learn deeply. Build boldly. Ship cleanly."*
-
-**Let's connect — [technosaran.me](https://technosaran.me)**
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,55:312e81,100:020617&height=70&section=footer" alt="" />
