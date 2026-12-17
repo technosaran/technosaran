@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/hero.webp" width="100%" alt="Saran R — E = mc² · Physics × Money × AI"/></p>
 
-<p align="center"><img src="./assets/ticker.svg" width="100%" alt="$SARAN ticker"/></p>
+<p align="center"><img src="./assets/ticker.svg" width="100%" alt="$SARAN ticker tape"/></p>
 
 <br/>
 
@@ -8,19 +8,23 @@
 >
 > I don't collect technologies. I put them into orbit around one centre — **arthaX**.
 
-<p align="center"><img src="./assets/orbit.svg" width="100%" alt="arthaX orbit"/></p>
+<p align="center"><img src="./assets/universe.svg" width="100%" alt="Galaxy orbit over circuit city Chennai"/></p>
 
-## `02 · THE PROOF`
+<p align="center"><img src="./assets/console.svg" width="100%" alt="Terminal, departures board and game HUD"/></p>
+
+<p align="center"><img src="./assets/certificate.svg" width="100%" alt="Banknote certificate, holographic card and Swiss poster"/></p>
+
+## `THE PROOF`
 
 | Signal | Transmission |
 |---|---|
 | **arthaX** | Personal wealth & portfolio intelligence — live at [arthax.technosaran.me](https://arthax.technosaran.me) |
-| **Observatory** | [technosaran.me](https://technosaran.me) — my portfolio, the window into the system |
+| **Observatory** | [technosaran.me](https://technosaran.me) — portfolio, the window into the system |
 | **Origin** | B.Tech AI & ML · Panimalar Engineering College · Class of 2027 |
 | **Base** | Chennai, India → the world |
 | **Engine** | Java first. Python for intelligence. TypeScript when the web calls. |
 
-## `03 · LAWS OF THIS UNIVERSE`
+## `LAWS OF THIS UNIVERSE`
 
 ```text
 I.    Energy is conserved. Simplicity is not optional.
